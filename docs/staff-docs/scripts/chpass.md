@@ -31,7 +31,7 @@ You can run chpass on any server.
 
     Changing password for: andromeda:*:1615:20:Andromeda Centauri,The OCF,,:/home/a/an/andromeda:/opt/share/utils/bin/sorried
 
-Let the user type in his new password (and verify it). Requirements are for
+Let the user type in their new password (and verify it). Requirements are for
 passwords to be at least 8 characters long. It is helpful to indicate that
 nothing will show up when the user starts typing.
 
