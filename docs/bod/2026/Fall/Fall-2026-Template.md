@@ -22,6 +22,7 @@ Attendance:
 - [ ] angelawuuski
 - [ ] studentkrisk
 - [ ] quasar
+- [ ] jerrywang
 
 Guests:
 
